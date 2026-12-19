@@ -1,0 +1,366 @@
+import type { Content } from './types'
+
+/** English. Translated from ja.ts (same facts only). Readings of names to be confirmed with the inn */
+export const en: Content = {
+  meta: {
+    title: 'Pension Risu no Koya | A small pension 5 minutes’ walk from the Hakuba Goryu Toomi slopes, with homemade natural cooking (sample site)',
+    description:
+      'A sample website for Pension Risu no Koya in Kamishiro, Hakuba, Nagano. A small, homely pension near the Hakuba Goryu Toomi slopes, serving homemade dinners with organically grown vegetables.',
+  },
+  demo: {
+    notice: 'This website is a sample created for a proposal.',
+  },
+  innName: 'Pension Risu no Koya',
+  area: 'HAKUBA GORYU · TOOMI',
+  nav: {
+    home: 'Home',
+    cuisine: 'Dining',
+    rooms: 'Rooms',
+    plans: 'Plans',
+    facilities: 'Facilities',
+    onsen: 'Hot Springs',
+    sightseeing: 'Things to Do',
+    guide: 'Before You Book',
+    access: 'Access',
+    faq: 'FAQ',
+    story: 'Our Story',
+    news: 'Journal',
+  },
+  pages: {
+    cuisine: { title: 'Dining', lead: 'Homemade natural cooking with plenty of organically grown vegetables.' },
+    rooms: { title: 'Rooms', lead: 'Twin rooms, a Japanese-style room and loft rooms. Nine rooms in all.' },
+    plans: { title: 'Stay plans', lead: '' },
+    facilities: { title: 'Facilities', lead: 'Baths, lounge and drying room.' },
+    onsen: { title: 'Baths', lead: '' },
+    sightseeing: { title: 'Things to do', lead: 'Five minutes’ walk to the slopes in winter; alpine flowers and highland fun in summer.' },
+    guide: { title: 'Before you book', lead: 'A few things we would like you to know before booking.' },
+    access: { title: 'Access', lead: 'About 2 minutes by car from JR Kamishiro Station and 7 minutes from Hakuba Station.' },
+    faq: { title: 'FAQ', lead: 'Frequently asked questions. Please feel free to call us with anything else.' },
+    story: { title: 'Our story', lead: 'The story of a small pension in the Hakuba woods where you can relax as if at home.' },
+    news: { title: 'News', lead: 'News and seasonal notes from the pension.' },
+  },
+  ui: {
+    menu: 'Menu',
+    skip: 'Skip to content',
+    reserveCta: 'Check availability',
+    more: 'Learn more',
+    roomCta: 'Check availability for this room',
+    call: 'Call',
+  },
+  home: {
+    title: ['In the Hakuba woods,', 'a homemade dinner.'],
+    message: {
+      heading: 'Five minutes’ walk to the slopes,\na small pension in the Hakuba woods',
+      body: [
+        'Risu no Koya is a nine-room pension near the Hakuba Goryu Toomi slopes, about five minutes away on foot.',
+        'Dinner is homemade, with plenty of organically grown vegetables and carefully chosen local ingredients.',
+        'We hope you will feel as relaxed here as you do at home.',
+        'Enjoy skiing and snowshoeing in winter, and alpine flowers and highland activities in summer.',
+      ],
+      signature: 'Pension Risu no Koya',
+    },
+    cards: {
+      story: 'The story of a small pension in the Hakuba woods.',
+      cuisine: 'Homemade dishes with plenty of organic vegetables.',
+      rooms: 'Twin rooms, a Japanese-style room and loft rooms.',
+      facilities: 'A lounge and a drying room; barbecues in summer.',
+      sightseeing: 'Five minutes’ walk to the slopes; alpine flowers in summer.',
+      guide: 'Bath hours and payment. Please read before booking.',
+      access: 'About 2 minutes by car from JR Kamishiro Station.',
+    },
+    location: {
+      heading: 'Near Hakuba Goryu Toomi',
+      rows: [
+        { label: 'To the slopes', value: 'Within 5 min on foot' },
+        { label: 'From JR Kamishiro Station (by car)', value: 'About 2 min' },
+        { label: 'From JR Hakuba Station (by car)', value: 'About 7 min' },
+      ],
+    },
+  },
+  story: {
+    chapters: [
+      {
+        title: 'A small pension in the Hakuba woods',
+        body: ['Risu no Koya is a nine-room pension in the Hakuba woods, near the Hakuba Goryu Toomi slopes. We hope you will relax here as if at home.'],
+      },
+      {
+        title: 'Homemade dinners with organic vegetables',
+        body: ['Dinner is homemade, with plenty of organically grown vegetables and carefully chosen local ingredients, at a reasonable price.'],
+      },
+      {
+        title: 'Five minutes’ walk to the slopes',
+        body: ['The slopes are about five minutes away on foot. Ask us about discounted lift tickets, discounts at hot springs after skiing, and snowshoe guides.'],
+      },
+      {
+        title: 'Alpine flowers and highland fun in summer',
+        body: ['In summer there are alpine botanical gardens and family attractions. We can also arrange paragliding, horse riding, rafting and soba-making.'],
+      },
+    ],
+  },
+  rooms: {
+    labels: { size: 'Size', beds: 'Bedding', capacity: 'Guests', view: 'View', facilities: 'Facilities' },
+    priceFrom: 'From {price} per adult',
+    items: [
+      {
+        type: 'twin',
+        name: 'Twin room',
+        text: 'A Western-style room with two beds, ideal for two.',
+        size: '12 m²',
+        beds: '2 beds',
+        capacity: '1–2',
+        view: '',
+        facilities: ['Heating', 'TV', 'Free Wi-Fi'],
+      },
+      {
+        type: 'family',
+        name: 'Japanese-style and loft rooms',
+        text: 'A Japanese-style room and rooms with a loft, for families and friends.',
+        size: '',
+        beds: 'Futons / beds',
+        capacity: '1–4',
+        view: '',
+        facilities: ['Heating', 'TV', 'Free Wi-Fi'],
+      },
+    ],
+    amenities: {
+      heading: 'Amenities',
+      items: ['Shampoo, conditioner, body soap and hair dryer', 'Toothbrush and face towel set (¥150) and bath towels (¥200) for rent', 'No yukata or pajamas'],
+    },
+  },
+  cuisine: {
+    promises: [
+      'Plenty of organically grown vegetables',
+      'Homemade with carefully chosen local ingredients',
+      'Barbecues in summer (extra charge)',
+      'Please tell us about food allergies before booking',
+    ],
+    meals: [
+      {
+        name: 'Dinner',
+        style: 'In the dining room',
+        time: '',
+        text: 'Homemade natural cooking with plenty of organically grown vegetables and local ingredients.',
+      },
+      {
+        name: 'Breakfast',
+        style: 'In the dining room',
+        time: '',
+        text: 'Breakfast is also served in the dining room.',
+      },
+    ],
+    menu: {
+      heading: 'About our food',
+      note: 'Menus change with the season and plan.',
+      items: ['Dishes with organically grown vegetables', 'Homemade dishes with local ingredients'],
+    },
+    allergy: {
+      heading: 'Allergies',
+      text: 'Please contact us about food allergies before booking.',
+    },
+  },
+  facilities: {
+    items: [
+      { name: 'Baths', hours: '16:30–21:00', text: 'Separate indoor baths for men and women.' },
+      { name: 'Lounge', hours: '', text: 'Relax here after dinner.' },
+      { name: 'Drying room', hours: '', text: 'For ski and snowboard wear and boots.' },
+      { name: 'Parking', hours: '', text: 'Free parking (10 cars, first come, first served).' },
+    ],
+  },
+  plans: {
+    note: 'Prices are per adult per night, including tax, and vary by date and number of guests.',
+    perPerson: 'Per adult',
+    empty: 'There are no plans available at the moment.',
+    book: 'Book this plan',
+  },
+  access: {
+    address: '22201-35 Kamishiro, Hakuba-mura, Kitaazumi-gun, Nagano 399-9211',
+    map: 'Map',
+    mapQuery: '長野県北安曇郡白馬村神城22201-35',
+    routes: [
+      { label: 'By car', value: 'About 60 minutes from Azumino IC, Nagano IC or Itoigawa IC.' },
+      { label: 'By train', value: 'About 2 minutes by car from JR Kamishiro Station, 7 minutes from Hakuba Station.' },
+      { label: 'By bus', value: 'From JR Nagano Station (east exit), take the bus for Hakuba Norikura, get off at Hakuba Goryu, then walk about 13 minutes.' },
+    ],
+    parking: { heading: 'Parking', text: 'Free parking (10 cars). *Winter tires are required in winter.' },
+    shuttle: {
+      heading: 'Pick-up',
+      text: 'Pick-up from JR Kamishiro or Hakuba Station may be possible. Please ask when booking.',
+    },
+  },
+  sightseeing: {
+    spots: [
+      { name: 'Hakuba Goryu Ski Resort (Toomi)', distance: 'Within 5 min on foot', text: 'The slopes next to the pension. On weekdays, ask us about rides to other ski resorts.' },
+      { name: 'Hakuba Goryu Alpine Botanical Garden', distance: '', text: 'In summer, take the gondola up to see alpine flowers.' },
+      { name: 'Snowshoeing', distance: '', text: 'Walk the winter forest on snowshoes. Ask us about a guide.' },
+    ],
+    course: {
+      heading: 'Fun in Hakuba',
+      lead: 'Seasonal activities we can arrange (extra charge).',
+      steps: [
+        { time: 'Winter', title: 'Skiing and snowboarding', text: 'Ask about discounted lift tickets and rentals.' },
+        { time: 'Summer', title: 'Sky and river', text: 'Paragliding, rafting, canoeing and horse riding.' },
+        { time: 'All year', title: 'Crafts', text: 'Pottery and soba-making experiences.' },
+      ],
+    },
+  },
+  guide: {
+    info: {
+      heading: 'Information',
+      items: [
+        { label: 'Check-in', value: 'From 15:00' },
+        { label: 'Check-out', value: 'By 10:00' },
+        { label: 'Baths', value: '16:30–21:00' },
+        { label: 'Payment', value: 'Cash on site (credit cards not accepted)' },
+        { label: 'Parking', value: 'Free (10 cars)' },
+      ],
+    },
+    cancel: {
+      heading: 'Cancellation policy',
+      items: [],
+      note: 'Please contact us for the cancellation policy.',
+    },
+    before: [
+      { title: 'Cash on site', text: 'Credit cards cannot be used at the pension.' },
+      { title: 'Winter tires in winter', text: 'If you come by car in winter, please use winter tires.' },
+      { title: 'No yukata or pajamas', text: 'Please bring them if needed. Toothbrushes and towels can be rented.' },
+    ],
+  },
+  faq: {
+    groups: [
+      {
+        heading: 'Rooms and meals',
+        items: [
+          { q: 'What kind of food do you serve?', a: 'Homemade dishes with plenty of organically grown vegetables.' },
+          { q: 'Can a family share a room?', a: 'Yes. We have a Japanese-style room and rooms with a loft.' },
+        ],
+      },
+      {
+        heading: 'Access and skiing',
+        items: [
+          { q: 'How close are the slopes?', a: 'About five minutes on foot.' },
+          { q: 'Can you pick us up at the station?', a: 'Pick-up from JR Kamishiro or Hakuba Station may be possible. Please ask when booking.' },
+        ],
+      },
+    ],
+  },
+  reserve: {
+    heading: 'Reservations and inquiries',
+    lead: 'You can also book or ask questions by phone.',
+    phoneLabel: 'Phone',
+    phone: '+81-261-75-2095',
+    hours: '',
+    online: 'Check availability online',
+    onlineNote: 'This is a sample site; bookings made here do not reach the pension.',
+  },
+  variants: {
+    a: {
+      hero: ['Hakuba highlands,', 'a breeze through the woods.'],
+      concept: 'A small nine-room pension five minutes’ walk from the slopes, with homemade natural cooking.',
+      points: [
+        { title: 'Five minutes’ walk to the slopes', body: 'A pension in the woods near the Hakuba Goryu Toomi slopes.' },
+        { title: 'Homemade dinners with organic vegetables', body: 'Organically grown vegetables and local ingredients, made by hand.' },
+        { title: 'Relax as if at home', body: 'Take your time in the lounge.' },
+      ],
+      roomsCatch: 'For two, or for the whole family.',
+      roomsLead: 'Twin rooms, a Japanese-style room and loft rooms. Nine rooms in all.',
+      info: [
+        { label: 'Rooms', value: '9' },
+        { label: 'Baths', value: 'Indoor baths (men / women)' },
+        { label: 'Check-in / out', value: '15:00 / 10:00' },
+        { label: 'Meals', value: 'Homemade natural cooking' },
+        { label: 'Payment', value: 'Cash only on site' },
+        { label: 'Parking', value: 'Free' },
+      ],
+    },
+    b: {
+      hero: 'Unwind in a cabin in the Hakuba woods',
+      intro:
+        'Five minutes’ walk from the Hakuba Goryu Toomi slopes, a small nine-room pension stands in the Hakuba woods. In the evening we serve homemade dishes with organically grown vegetables. Relax here as if at home.',
+      closing: 'Take your time in the Hakuba woods.',
+      roomText: 'Nine rooms: 12 m² twin rooms, a Japanese-style room and rooms with a loft. Every room has heating, a TV and free Wi-Fi.',
+      closingTitle: 'A small pension in the Hakuba woods',
+      closingBody: [
+        'Five minutes’ walk from the Hakuba Goryu Toomi slopes, a small nine-room pension stands in the Hakuba woods.',
+        'Dinner is homemade, with plenty of organically grown vegetables and carefully chosen local ingredients.',
+        'Enjoy skiing and snowshoeing in winter, and alpine flowers and highland activities in summer.',
+        'Take your time in the Hakuba woods.',
+      ],
+      articles: {
+        plans: { title: 'A night at Risu no Koya in Hakuba', text: 'Our stay plans and rates. You can also check availability for your dates here.' },
+        cuisine: { title: 'Homemade dinners with organic vegetables', text: 'Homemade dishes with plenty of organically grown vegetables and local ingredients.' },
+        sightseeing: { title: 'To the slopes, to the highlands', text: 'In winter, five minutes’ walk to the slopes. In summer, alpine flowers, paragliding and rafting.' },
+      },
+    },
+    c: {
+      cards: {
+        cuisine: 'Homemade dinners with organic vegetables.',
+        rooms: 'Western, Japanese-style and loft rooms.',
+        facilities: 'A lounge and a drying room.',
+        sightseeing: 'Five minutes’ walk to the slopes.',
+        guide: 'Bath hours and payment.',
+        access: 'About 2 minutes by car from Kamishiro Station.',
+        story: 'The story of a small pension in the woods.',
+      },
+    },
+  },
+  news: {
+    heading: 'News',
+    lead: 'News and seasonal notes from the inn.',
+    more: 'All news',
+    empty: 'No news yet.',
+    back: 'Back to home',
+    loadFailed: 'Could not load the news.',
+  },
+  footer: { credit: 'Made by Site Create (sample site for a proposal)', sitemap: 'Site map' },
+  booking: {
+    title: 'Reservation',
+    lead: 'Choose your dates on the calendar and book directly.',
+    demoNote: 'This is a sample site for a proposal. You can try booking, but it is not sent to the inn and no stay is confirmed.',
+    steps: ['Dates & plan', 'Your details', 'Confirm'],
+    plan: 'Plan',
+    guests: 'Guests',
+    guestsUnit: '{n}',
+    calendarHelp: 'Choose your check-in date',
+    pickCheckOut: 'Choose your check-out date',
+    legend: { available: 'Available', few: 'Few left', full: 'Full', closed: 'Closed' },
+    prevMonth: 'Previous month',
+    nextMonth: 'Next month',
+    checkIn: 'Check-in',
+    checkOut: 'Check-out',
+    nights: '{n} night(s)',
+    maxNights: 'You can book up to {n} nights at a time.',
+    notSelected: 'Not selected',
+    total: 'Total (tax included)',
+    breakdown: '{price} × {guests} guest(s) × {nights} night(s)',
+    toGuestInfo: 'Enter your details',
+    back: 'Back',
+    toConfirm: 'Review',
+    submit: 'Book now',
+    submitting: 'Sending…',
+    required: 'Required',
+    form: {
+      name: 'Name',
+      namePlaceholder: 'e.g. Jane Smith',
+      email: 'Email',
+      phone: 'Phone',
+      arrival: 'Estimated arrival time',
+      arrivalUndecided: 'Not sure yet',
+      message: 'Requests (optional)',
+      messagePlaceholder: 'e.g. Two children (one elementary school, one preschool).',
+    },
+    confirmTitle: 'Review your booking',
+    done: {
+      title: 'Your booking has been received',
+      number: 'Booking number',
+      note: 'This is a sample site, so no confirmation email is sent and the inn is not notified.',
+      backHome: 'Back to home',
+    },
+    unavailable: 'Some of the selected nights are full or closed. Please choose other dates.',
+    errors: {
+      loadFailed: 'Could not load availability. Please try again later.',
+      full: 'Sorry, the selected dates have just become full. Please choose other dates.',
+      invalid: 'Please check your entries.',
+      generic: 'Could not send. Please try again later.',
+    },
+  },
+}
