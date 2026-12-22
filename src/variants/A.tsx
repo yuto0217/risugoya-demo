@@ -470,7 +470,7 @@ function RoomCardA({ lang, index }: { lang: LangCode; index: number }) {
         </div>
       )}
       <Link
-        to={to(lang, 'reserve')}
+        to={`${to(lang, 'reserve')}?room=${r.type}`}
         className="mt-3 flex h-12 items-center justify-center gap-2 rounded-sm bg-accent text-sm font-bold tracking-[0.1em] text-accent-foreground transition hover:brightness-110"
       >
         {w(lang, 'roomBook')}

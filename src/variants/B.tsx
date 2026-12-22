@@ -164,9 +164,9 @@ function LabelB({ label, children, as: Tag = 'h2' }: { label?: string; children:
   )
 }
 
-function CheckB({ lang }: { lang: LangCode }) {
+function CheckB({ lang, room }: { lang: LangCode; room: string }) {
   return (
-    <Link to={to(lang, 'reserve')} className="inline-flex h-12 items-center bg-accent px-10 text-sm tracking-[0.2em] text-accent-foreground transition hover:brightness-110">
+    <Link to={`${to(lang, 'reserve')}?room=${room}`} className="inline-flex h-12 items-center bg-accent px-10 text-sm tracking-[0.2em] text-accent-foreground transition hover:brightness-110">
       {w(lang, 'check')}
     </Link>
   )
@@ -437,7 +437,7 @@ export function RoomsB({ lang }: { lang: LangCode }) {
             />
           </div>
           <p className="mt-8">
-            <CheckB lang={lang} />
+            <CheckB lang={lang} room={r.type} />
           </p>
         </FeatureB>
       ))}

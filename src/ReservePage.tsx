@@ -55,7 +55,7 @@ export function ReservePage({
   const minMonth = first.slice(0, 7)
   const maxMonth = addMonths(last.slice(0, 7), 1)
 
-  // トップページの空室検索・プランのページから来たときの条件（?checkIn=…&nights=…&guests=…&plan=…）
+  // トップページの空室検索・プランのページから来たときの条件（?checkIn=…&nights=…&guests=…&plan=…&room=…）
   const [params] = useSearchParams()
   const initial = useMemo(() => {
     const checkIn = params.get('checkIn')
@@ -65,6 +65,7 @@ export function ReservePage({
     const validNights = Number.isInteger(nights) && nights >= 1 && nights <= maxNights ? nights : 1
     return {
       plan: params.get('plan'),
+      room: params.get('room'),
       guests: Number.isInteger(guests) && guests >= 1 ? guests : 2,
       checkIn: validCheckIn,
       checkOut: validCheckIn ? addDays(validCheckIn, validNights) : null,
@@ -80,6 +81,8 @@ export function ReservePage({
   const [guestsInput, setGuests] = useState(initial.guests)
   const plan =
     planList.data?.find((p) => p.id === planId) ??
+    // 客室の「このお部屋の空室を見る」から来たときは、そのお部屋の最初のプラン
+    planList.data?.find((p) => p.room === initial.room) ??
     planList.data?.find((p) => roomTypes[p.room].maxGuests >= guestsInput) ??
     planList.data?.[0] ??
     null
